@@ -1,0 +1,6 @@
+{
+  "name": "Cloud Storage Learn",
+  "description": "An interactive, educational Cloud Storage Learning Platform designed for Computer Engineering students. Demonstrates virtualization, EC2, EBS, and S3 with custom laboratories, quizzes, and an AI Architect tutor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
